@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Learning Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Daily Learning Tracker</h1>
+        <p>Daily Learning Tracker using Flexbox,Responsive,Grid, and Media Queries</p>
+    </header>
+
+    <section class="controls">
+        <input type="text" id="dayTitle" placeholder="Enter Day Title (Example: Day 7)">
+        <textarea id="dayDesc" placeholder="Enter what you learned"></textarea>
+        <button onclick="addDay()">Add New Day</button>
+    </section>
+
+    <section class="days-container" id="daysContainer">
+
+        <div class="day-card">
+            <h2>Day 1</h2>
+            <p>HTML Basics - Structure, headings, paragraphs, images, links.</p>
+            <div class="btn-group">
+                <button onclick="editDay(this)">Edit</button>
+                <button onclick="deleteDay(this)" class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+        <div class="day-card">
+            <h2>Day 2</h2>
+            <p>CSS Basics - Colors, selectors, fonts, spacing, box model.</p>
+            <div class="btn-group">
+                <button onclick="editDay(this)">Edit</button>
+                <button onclick="deleteDay(this)" class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+        <div class="day-card">
+            <h2>Day 3</h2>
+            <p>Flexbox - display:flex, justify-content, align-items, flex-wrap.</p>
+            <div class="btn-group">
+                <button onclick="editDay(this)">Edit</button>
+                <button onclick="deleteDay(this)" class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+        <div class="day-card">
+            <h2>Day 4</h2>
+            <p>Forms & Inputs - Text fields, labels, buttons, input handling.</p>
+            <div class="btn-group">
+                <button onclick="editDay(this)">Edit</button>
+                <button onclick="deleteDay(this)" class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+        <div class="day-card">
+            <h2>Day 5</h2>
+            <p>JavaScript Basics - Variables, functions, events, conditions.</p>
+            <div class="btn-group">
+                <button onclick="editDay(this)">Edit</button>
+                <button onclick="deleteDay(this)" class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+        <div class="day-card">
+            <h2>Day 6</h2>
+            <p>DOM Manipulation - Selecting elements, changing content, event listeners.</p>
+            <div class="btn-group">
+                <button onclick="editDay(this)">Edit</button>
+                <button onclick="deleteDay(this)" class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
